@@ -22,13 +22,13 @@ modules:
     sources:
       - type: git
         url: https://codeberg.org/jaerrib/wightwatch_keep.git
-        tag: 1.6.0.1
-        commit: f3065ff5b830675524aaf13359b887d012bf1745
+        tag: 1.6.1
+        commit: b202eb1c368b70229dca6711c9c38907443e2bfd
 
       - type: file
-        url: https://codeberg.org/jaerrib/wightwatch_keep/releases/download/1.6.0.1/Wightwatch_Keep-1.6.0.1.pck
+        url: https://codeberg.org/jaerrib/wightwatch_keep/releases/download/1.6.1/Wightwatch_Keep-1.6.1.pck
         dest-filename: Wightwatch_Keep.pck
-        sha256: bdcb59c07d869d2c861e44259b98c22390dc6165ae5a31b43311dbe147df7115
+        sha256: 434b4af54c7d03905e5152ed1cfe010284952f6cf06233a38ab19b7f4a94d60f
 
     build-commands:
       - install -Dm644 Wightwatch_Keep.pck ${FLATPAK_DEST}/bin/godot-runner.pck
